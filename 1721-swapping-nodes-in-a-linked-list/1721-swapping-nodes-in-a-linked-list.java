@@ -14,12 +14,10 @@ class Solution {
         for(int q=1;q<k;q++){
             i=i.next;
         }
-        ListNode a=head;
+        ListNode a=i;
         ListNode j=head;
-        for(int x=0;x<k;x++){
-            a=a.next;
-        }
-        while(a!=null){
+        
+        while(a.next!=null){
             a=a.next;
             j=j.next;
         }
