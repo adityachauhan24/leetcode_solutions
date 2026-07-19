@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0287-find-the-duplicate-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 | [0503-next-greater-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0503-next-greater-element-ii) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0143-reorder-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0143-reorder-list) |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0881-boats-to-save-people](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0881-boats-to-save-people) |
 ## Linked List
 |  |
