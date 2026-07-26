@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0682-baseball-game) |
+| [0713-subarray-product-less-than-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0881-boats-to-save-people](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0881-boats-to-save-people) |
 | [1109-corporate-flight-bookings](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1109-corporate-flight-bookings) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
+| [0713-subarray-product-less-than-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Bit Manipulation
 |  |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0713-subarray-product-less-than-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Prefix Sum
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0713-subarray-product-less-than-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1109-corporate-flight-bookings](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1109-corporate-flight-bookings) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
