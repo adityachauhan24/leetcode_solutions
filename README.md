@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0016-3sum-closest) |
+| [0051-n-queens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0051-n-queens) |
 ## Binary Search
 |  |
 | ------- |
