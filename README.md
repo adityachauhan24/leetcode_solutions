@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0051-n-queens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0075-sort-colors) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0229-majority-element-ii) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0075-sort-colors) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0143-reorder-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0143-reorder-list) |
 | [0287-find-the-duplicate-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
