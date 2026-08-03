@@ -13,30 +13,37 @@
  *     }
  * }
  */
+import java.util.*;
+
 class Solution {
-    public static int level(TreeNode root){
-        if(root==null) return 0;
-        return 1+Math.max(level(root.right),level(root.left));
-    }
-    public static List<Integer> print(TreeNode root,int lev,int k,List<Integer> ans){
-        if(root==null) return ans;
-        if(lev==k) ans.add(root.val);
-        print(root.left,lev+1,k,ans);
-        print(root.right,lev+1,k,ans);
-        return ans;
-        
-    }
     public List<List<Integer>> levelOrder(TreeNode root) {
-
-
-
+        List<List<Integer>> result = new ArrayList<>();
         
-        List<List<Integer>> ans= new ArrayList<>();
-        int h = level(root);
-
-        for(int i = 0; i < h; i++){
-            ans.add(print(root, 0, i, new ArrayList<>()));
+        if (root == null) {
+            return result;
         }
-        return ans;
+        
+        Queue<TreeNode> queue = new LinkedList<>();
+        queue.add(root);
+        
+        while (!queue.isEmpty()) {
+            int levelSize = queue.size();
+            List<Integer> currentLevel = new ArrayList<>();
+            
+            for (int i = 0; i < levelSize; i++) {
+                TreeNode currentNode = queue.remove();
+                currentLevel.add(currentNode.val);
+
+                if (currentNode.left != null) {
+                    queue.add(currentNode.left);
+                }
+                if (currentNode.right != null) {
+                    queue.add(currentNode.right);
+                }
+            }
+
+            result.add(currentLevel);
+        }
+        return result;
     }
 }
