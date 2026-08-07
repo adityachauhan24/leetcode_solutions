@@ -23,6 +23,7 @@ class Solution {
                     b--;
                 }else{
                     a++;
+                    
                 }
 
             }
