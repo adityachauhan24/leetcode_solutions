@@ -5,11 +5,11 @@ class Solution {
         int z=0;
         for(int e=0;e<nums.length;e++){
             if(nums[e]==0){
-                z++;
+                k--;
             }
-            while(z>k){
+            if(k<0){
                 if(nums[s]==0){
-                    z--;
+                    k++;
                 }
                 s++;
             }
