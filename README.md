@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0143-reorder-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2487-remove-nodes-from-linked-list) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
