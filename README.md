@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0495-teemo-attacking) |
 | [0503-next-greater-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0575-distribute-candies](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0575-distribute-candies) |
 | [0682-baseball-game](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0881-boats-to-save-people](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0881-boats-to-save-people) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0575-distribute-candies](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0575-distribute-candies) |
 | [0904-fruit-into-baskets](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
 ## Sliding Window
 |  |
