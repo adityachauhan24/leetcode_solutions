@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0189-rotate-array) |
+| [0628-maximum-product-of-three-numbers](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
 ## Recursion
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0575-distribute-candies) |
+| [0628-maximum-product-of-three-numbers](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0881-boats-to-save-people](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0881-boats-to-save-people) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0455-assign-cookies](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0455-assign-cookies) |
+| [0628-maximum-product-of-three-numbers](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0881-boats-to-save-people) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Linked List
