@@ -17,6 +17,7 @@ class Solution {
     public int kthSmallest(TreeNode root, int k) {
         ArrayList<Integer> ans=new ArrayList<>();
         inorder(root,ans);
+        if(ans.size()<k) return -1;
         return ans.get(k-1);
     }
     void inorder(TreeNode root, ArrayList<Integer> ans){
