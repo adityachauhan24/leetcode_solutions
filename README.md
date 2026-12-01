@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0575-distribute-candies) |
 | [0904-fruit-into-baskets](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0904-fruit-into-baskets) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 ## Sliding Window
 |  |
 | ------- |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0229-majority-element-ii) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 ## Tree
 |  |
 | ------- |
