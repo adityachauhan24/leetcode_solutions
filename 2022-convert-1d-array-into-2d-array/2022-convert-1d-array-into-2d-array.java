@@ -11,6 +11,7 @@ class Solution {
                 ans[i][j]=original[x++];
             }
         }
+        
         return ans;
     }
 }
