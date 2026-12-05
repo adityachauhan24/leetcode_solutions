@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0070-climbing-stairs) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0152-maximum-product-subarray](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0746-min-cost-climbing-stairs) |
 ## Backtracking
