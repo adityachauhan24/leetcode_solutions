@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
+| [2678-number-of-senior-citizens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2678-number-of-senior-citizens) |
 ## Two Pointers
 |  |
 | ------- |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2678-number-of-senior-citizens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2678-number-of-senior-citizens) |
 ## Dynamic Programming
 |  |
 | ------- |
