@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2678-number-of-senior-citizens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2678-number-of-senior-citizens) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityachauhan24/leetcode_solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0113-path-sum-ii) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityachauhan24/leetcode_solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Binary Search
 |  |
 | ------- |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 | [2032-two-out-of-three](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2032-two-out-of-three) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityachauhan24/leetcode_solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Stack
 |  |
 | ------- |
