@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0051-n-queens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0113-path-sum-ii) |
 ## Binary Search
 |  |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 | [2032-two-out-of-three](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2032-two-out-of-three) |
