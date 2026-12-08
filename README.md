@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0038-count-and-say](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0038-count-and-say) |
 | [0168-excel-sheet-column-title](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
