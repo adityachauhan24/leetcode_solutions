@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0051-n-queens) |
+| [0077-combinations](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0113-path-sum-ii) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adityachauhan24/leetcode_solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
