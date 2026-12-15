@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0143-reorder-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0146-lru-cache) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2487-remove-nodes-from-linked-list) |
 ## Divide and Conquer
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0229-majority-element-ii) |
@@ -509,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0146-lru-cache) |
 | [0295-find-median-from-data-stream](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0295-find-median-from-data-stream) |
 ## Data Stream
 |  |
@@ -540,4 +543,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0051-n-queens) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
