@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2032-two-out-of-three](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2032-two-out-of-three) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0881-boats-to-save-people) |
 | [0973-k-closest-points-to-origin](https://github.com/adityachauhan24/leetcode_solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/adityachauhan24/leetcode_solutions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adityachauhan24/leetcode_solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Linked List
